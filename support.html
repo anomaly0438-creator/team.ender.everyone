@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모두의 암기 - 고객 지원</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #FFF9F5 0%, #FFE8D6 100%);
+            min-height: 100vh;
+            color: #594A42;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+
+        .app-name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #FF9494;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            color: #8D6E63;
+        }
+
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 0 rgba(230, 213, 195, 0.5);
+            border: 2px solid rgba(230, 213, 195, 0.3);
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #FF9494;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-content {
+            line-height: 1.8;
+            color: #594A42;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: #FFF9F5;
+            border-radius: 16px;
+            margin-bottom: 12px;
+            text-decoration: none;
+            color: #594A42;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 148, 148, 0.2);
+        }
+
+        .contact-icon {
+            font-size: 24px;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-label {
+            font-size: 14px;
+            color: #8D6E63;
+        }
+
+        .contact-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #594A42;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid rgba(230, 213, 195, 0.5);
+            padding: 20px 0;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #594A42;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .faq-answer {
+            color: #8D6E63;
+            padding-left: 24px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8D6E63;
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: #FF9494;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .response-time {
+            background: #E8F5E9;
+            color: #4CAF50;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            display: inline-block;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">📚</div>
+            <h1 class="app-name">모두의 암기</h1>
+            <p class="tagline">나만의 단어장으로 쉽게 암기</p>
+        </header>
+
+        <div class="card">
+            <h2 class="card-title">📧 문의하기</h2>
+            <div class="card-content">
+                <p>앱 사용 중 문제가 발생하거나 건의사항이 있으시면 언제든지 연락해 주세요.</p>
+
+                <a href="mailto:teamenderdev@gmail.com" class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div class="contact-info">
+                        <div class="contact-label">이메일</div>
+                        <div class="contact-value">teamenderdev@gmail.com</div>
+                    </div>
+                </a>
+
+                <div class="response-time">평균 응답 시간: 24시간 이내</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">❓ 자주 묻는 질문</h2>
+            <div class="card-content">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q.</span>
+                        <span>단어 데이터는 어디에 저장되나요?</span>
+                    </div>
+                    <div class="faq-answer">
+                        모든 단어 데이터는 사용자의 기기에 로컬로 저장됩니다. 서버에 업로드되지 않으므로 개인정보가 안전하게 보호됩니다.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q.</span>
+                        <span>앱을 삭제하면 데이터가 사라지나요?</span>
+                    </div>
+                    <div class="faq-answer">
+                        네, 앱을 삭제하면 저장된 모든 단어와 학습 기록이 삭제됩니다. 중요한 데이터는 앱 삭제 전에 백업해 주세요.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q.</span>
+                        <span>광고를 제거할 수 있나요?</span>
+                    </div>
+                    <div class="faq-answer">
+                        현재 광고 제거 기능은 제공되지 않습니다. 광고 수익은 앱의 지속적인 개발과 유지보수에 사용됩니다.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q.</span>
+                        <span>망각 곡선이란 무엇인가요?</span>
+                    </div>
+                    <div class="faq-answer">
+                        망각 곡선은 에빙하우스가 발견한 기억 감소 패턴입니다. 모두의 암기는 이를 기반으로 최적의 복습 시점을 알려드려 효율적인 암기를 도와드립니다.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q.</span>
+                        <span>버그를 발견했어요. 어떻게 신고하나요?</span>
+                    </div>
+                    <div class="faq-answer">
+                        위의 이메일로 버그 내용과 함께 기기 정보, 앱 버전을 보내주시면 빠르게 수정하겠습니다.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">📱 앱 정보</h2>
+            <div class="card-content">
+                <p><strong>앱 이름:</strong> 모두의 암기</p>
+                <p><strong>개발자:</strong> Team Ender</p>
+                <p><strong>지원 플랫폼:</strong> Android, iOS</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Team Ender. All rights reserved.</p>
+            <p style="margin-top: 8px;">
+                <a href="privacy-policy.html">개인정보처리방침</a>
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
